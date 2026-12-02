@@ -1,3 +1,5 @@
+package practicalwork.codeconvention;
+
 public class Main {
 public static void main(String[] args) {
 

@@ -1,3 +1,5 @@
+package practicalwork.codeconvention;
+
 // Реалізація принципів ООП
 public abstract class Student {
 

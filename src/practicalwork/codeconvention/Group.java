@@ -1,3 +1,5 @@
+package practicalwork.codeconvention;
+
 //реалізація принципу інкапсуляції
 public class Group {
 
@@ -33,7 +35,7 @@ public class Group {
 
     //метод виведення інформації про групу
     public void showInfo() {
-        System.out.println("Group: " + groupName);
+        System.out.println("practicalwork.codeconvention.Group: " + groupName);
         System.out.println("Specialty: " + specialty);
     }
 }

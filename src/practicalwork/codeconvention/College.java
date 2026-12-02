@@ -1,3 +1,5 @@
+package practicalwork.codeconvention;
+
 //реалізація принципу інкапсуляції
 public class College {
 
@@ -33,7 +35,7 @@ public class College {
 
     //метод виведення інформації про коледж
     public void showInfo() {
-        System.out.println("College: " + name);
+        System.out.println("practicalwork.codeconvention.College: " + name);
         System.out.println("City: " + city);
     }
 }

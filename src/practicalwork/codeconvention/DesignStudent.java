@@ -1,10 +1,12 @@
-public class ITStudent extends Student implements Nameble, Printable {
+package practicalwork.codeconvention;
+
+public class DesignStudent extends Student implements Nameable, Printable {
 
     private String className;
 
-    public ITStudent(String name, int age, String specialty) {
+    public DesignStudent(String name, int age, String specialty) {
         super(name, age, specialty);
-        this.className = "ITStudent";
+        this.className = "practicalwork.codeconvention.DesignStudent";
     }
 
     @Override
@@ -19,13 +21,13 @@ public class ITStudent extends Student implements Nameble, Printable {
 
     @Override
     public void printInfo() {
-        System.out.println("IT Student: " + name);
+        System.out.println("Design practicalwork.codeconvention.Student: " + name);
         System.out.println("Specialty: " + specialty);
     }
 
     @Override
     public void showInfo() {
-        System.out.println("IT Student");
+        System.out.println("Design practicalwork.codeconvention.Student");
         System.out.println("Name: " + name);
         System.out.println("Age: " + age);
         System.out.println("Specialty: " + specialty);
