@@ -1,5 +1,8 @@
 package practicalwork.codeconvention;
 
+import observer.BankAccount;
+import observer.AccountHolder;
+
 public class Main {
         public static void main(String[] args) {
 
@@ -43,5 +46,18 @@ public class Main {
 
                 Student wrappedStudent = new StudentWrapper(student1);
                 wrappedStudent.showInfo();
+
+                System.out.println("\n=== Observer ===");
+
+                BankAccount account = new BankAccount(1000);
+
+                AccountHolder holder = new AccountHolder("Марія");
+
+                account.addObserver(holder);
+
+                System.out.println("Початковий баланс: " + account.getBalance() + " грн");
+
+                account.deposit(500);
+                account.withdraw(200);
         }
 }
