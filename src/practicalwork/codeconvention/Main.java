@@ -30,5 +30,14 @@ public class Main {
 
                 student1.showInfo("Програмування");
                 student1.showInfo("Програмування", 85);
+
+                System.out.println("\n=== Singleton ===");
+
+                Singleton first = Singleton.getInstance();
+                Singleton second = Singleton.getInstance();
+
+                first.showMessage();
+
+                System.out.println("Один і той самий об'єкт: " + (first == second));
         }
 }
