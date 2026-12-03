@@ -1,4 +1,3 @@
-
 package practicalwork.codeconvention;
 
 public class Main {
@@ -39,5 +38,10 @@ public class Main {
                 first.showMessage();
 
                 System.out.println("Один і той самий об'єкт: " + (first == second));
+
+                System.out.println("\n=== Wrapper ===");
+
+                Student wrappedStudent = new StudentWrapper(student1);
+                wrappedStudent.showInfo();
         }
 }

@@ -6,7 +6,7 @@ public class DesignStudent extends Student implements Nameable, Printable {
 
     public DesignStudent(String name, int age, String specialty) {
         super(name, age, specialty);
-        this.className = "practicalwork.codeconvention.DesignStudent";
+        this.className = "DesignStudent";
     }
 
     @Override
@@ -21,13 +21,13 @@ public class DesignStudent extends Student implements Nameable, Printable {
 
     @Override
     public void printInfo() {
-        System.out.println("Design practicalwork.codeconvention.Student: " + name);
+        System.out.println("Design Student: " + name);
         System.out.println("Specialty: " + specialty);
     }
 
     @Override
     public void showInfo() {
-        System.out.println("Design practicalwork.codeconvention.Student");
+        System.out.println("Design Student");
         System.out.println("Name: " + name);
         System.out.println("Age: " + age);
         System.out.println("Specialty: " + specialty);
